@@ -1,3 +1,11 @@
+<!-- 門面開始 -->
+<p align="center"><a href="https://larryveryhandsome.github.io/tw-progress-report/"><img src="docs/cover.webp" alt="工作進度彙報：這週做了什麼，一鍵變成 LINE 文字" width="100%"></a></p>
+
+<p align="center"><a href="https://larryveryhandsome.github.io/tw-progress-report/"><img alt="打開來用" src="https://img.shields.io/badge/%E2%96%B6%20%E6%89%93%E9%96%8B%E4%BE%86%E7%94%A8-2b5fc7?style=for-the-badge"></a> <a href="https://line.me/ti/p/xzHT2IywOM"><img alt="加 LINE 問" src="https://img.shields.io/badge/%F0%9F%92%AC%20%E5%8A%A0%20LINE%20%E5%95%8F%E6%9E%97%E5%85%B6%E8%A1%9E-06C755?style=for-the-badge"></a> <a href="LICENSE"><img alt="Apache-2.0 授權" src="https://img.shields.io/badge/%E5%85%8D%E8%B2%BB%E9%96%8B%E6%BA%90%20Apache_2.0-5d667a?style=for-the-badge"></a></p>
+
+<p align="center"><sub>Weekly progress reports with period-over-period changes and a ready-to-paste LINE summary.</sub></p>
+<!-- 門面結束 -->
+
 # tw-progress-report｜案場進度彙報
 
 建案案場、工程或小團隊每週（或每天）都要跟主管、業主回報進度：做到哪、卡在哪、下週要做什麼、客戶跟得怎樣。
@@ -15,6 +23,14 @@ Word 檔改來改去、LINE 打一長串又難看？這個網頁幫你：
 線上試用：<https://larryveryhandsome.github.io/tw-progress-report/>（示範資料全部是假的）
 
 ---
+
+<!-- 畫面開始 -->
+## 畫面
+
+<table><tr><td width="76%"><img src="docs/shot-desktop.webp" alt="電腦版畫面"></td><td width="24%"><img src="docs/shot-mobile.webp" alt="手機版畫面"></td></tr></table>
+
+<sub>畫面裡的店名、人名、地址、電話都是示範資料。</sub>
+<!-- 畫面結束 -->
 
 ## 適合誰
 
